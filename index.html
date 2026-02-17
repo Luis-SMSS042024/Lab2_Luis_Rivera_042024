@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Laboratorio 2 - Eventos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <h1>Panel de Eventos JS</h1>
+      <p>8 eventos requeridos + 1 extra (wheel)</p>
+    </header>
+
+    <section class="grid">
+      <article class="card bg1" id="ev1" tabindex="0">
+        <h2>1. Click</h2>
+        <p>Haz clic aquí</p>
+        <small class="out" id="out1">Estado: listo</small>
+      </article>
+
+      <article class="card bg2" id="ev2" tabindex="0">
+        <h2>2. Dblclick</h2>
+        <p>Doble clic aquí</p>
+        <small class="out" id="out2">Estado: listo</small>
+      </article>
+
+      <article class="card bg3" id="ev3" tabindex="0">
+        <h2>3. Mouseover</h2>
+        <p>Pasa mouse aquí</p>
+        <small class="out" id="out3">Estado: listo</small>
+      </article>
+
+      <article class="card bg4" id="ev4" tabindex="0">
+        <h2>4. Mouseout</h2>
+        <p>Entra y sal del panel</p>
+        <small class="out" id="out4">Estado: listo</small>
+      </article>
+
+      <article class="card bg5" id="ev5">
+        <h2>5. Keydown</h2>
+        <p>Presiona tecla</p>
+        <input class="in" id="in5" type="text" placeholder="Escribe aquí..." />
+        <small class="out" id="out5">Estado: listo</small>
+      </article>
+
+      <article class="card bg6" id="ev6">
+        <h2>6. Keyup</h2>
+        <p>Suelta tecla</p>
+        <input class="in" id="in6" type="text" placeholder="Escribe aquí..." />
+        <small class="out" id="out6">Estado: listo</small>
+      </article>
+
+      <article class="card bg7" id="ev7">
+        <h2>7. Focus</h2>
+        <p>Clic en input</p>
+        <input class="in" id="in7" type="text" placeholder="Focus aquí..." />
+        <small class="out" id="out7">Estado: listo</small>
+      </article>
+
+      <article class="card bg8" id="ev8">
+        <h2>8. Blur</h2>
+        <p>Sal del input</p>
+        <input class="in" id="in8" type="text" placeholder="Clic afuera..." />
+        <small class="out" id="out8">Estado: listo</small>
+      </article>
+
+      <article class="card bg9" id="ev9" tabindex="0">
+        <h2>9. Wheel (Extra)</h2>
+        <p>Usa rueda del mouse</p>
+        <small class="out" id="out9">Estado: listo</small>
+      </article>
+    </section>
+
+    <footer class="bar">
+      <span id="status">Listo para interactuar</span>
+      <button id="reset" type="button">Reiniciar</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
